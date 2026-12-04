@@ -1,110 +1,55 @@
-.portfolio {
-  max-width: 1250px;
-  margin: 35px auto;
-  padding: 25px;
-  display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  gap: 25px;
-  align-items: stretch;
-}
-
-.main-content {
-  min-width: 0;
-}
-
-.welcome {
-  min-height: 240px;
-  padding: 35px;
-  background: #fff0f5;
-  border: 1px solid #f0c5d5;
-  border-radius: 20px;
+.topnav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 15px;
+  gap: 8px 24px;
+  padding: 14px 32px;
+  background: #a84e75;
+  box-shadow: 0 3px 12px rgba(168, 78, 117, 0.12);
 }
 
-.eyebrow {
-  color: #c66b91;
-  font-size: 12px;
-  letter-spacing: 2px;
+.brand {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
 }
 
-.welcome h2 {
-  color: #a84e75;
-  font-size: 32px;
-  line-height: 1.3;
+.topnav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.welcome h2 span {
-  color: #d68ba8;
-}
-
-.welcome p {
-  color: #92677a;
-}
-
-.welcome-decoration {
-  font-size: 65px;
-}
-
-.quote-card {
-  margin: 25px 0;
-  padding: 35px;
-  background: #fce8f0;
-  border: 1px solid #f0c5d5;
-  border-radius: 18px;
-  text-align: center;
-}
-
-.quote-card h2 {
-  color: #a84e75;
-}
-
-.quote-card p {
-  color: #76505f;
-  font-style: italic;
-  line-height: 1.8;
-}
-
-.quote-decoration {
+.topnav ul a {
   display: block;
-  color: #c66b91;
-  font-size: 25px;
+  padding: 7px 15px;
+  border-radius: 20px;
+  color: #fff0f5;
+  text-decoration: none;
+  transition: 0.2s;
 }
 
-.interaction {
-  padding: 25px;
-  background: #fff0f5;
-  border: 1px solid #f0c5d5;
-  border-radius: 18px;
+.topnav ul a:hover {
+  background: rgba(255, 255, 255, 0.15);
 }
 
-.interaction p {
-  padding: 14px;
-  border-left: 4px solid #c66b91;
-  background: white;
-  color: #76505f;
-  border-radius: 5px;
+.topnav ul a.active {
+  background: #ffffff;
+  color: #a84e75;
+  font-weight: bold;
 }
 
-@media (max-width: 700px) {
-  .portfolio {
-    display: flex;
-    flex-direction: column;
-    margin: 10px;
-    padding: 12px;
+@media (max-width: 600px) {
+  .topnav {
+    padding: 12px 18px;
   }
 
-  .welcome {
-    padding: 22px;
-  }
-
-  .welcome h2 {
-    font-size: 25px;
-  }
-
-  .welcome-decoration {
-    font-size: 45px;
+  .topnav ul {
+    width: 100%;
   }
 }

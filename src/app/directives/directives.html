@@ -1,0 +1,98 @@
+<main class="resume">
+  <h1>Directives and Control Flow ♡</h1>
+
+  <p class="lead">
+    Angular's built-in control flow decides what appears
+    on the page and how many times it appears.
+  </p>
+
+  <section class="demo">
+    <h2 class="section-title">1. Show or Hide with &#64;if</h2>
+
+    <button type="button" (click)="toggleProjects()">
+      {{ showProjects ? 'Hide' : 'Show' }} my projects
+    </button>
+
+    @if (showProjects) {
+      <p class="ok">
+        My projects are visible. You can see the
+        &#64;for example below.
+      </p>
+    } @else {
+      <p class="muted">
+        My projects are hidden. Click the button to show them again.
+      </p>
+    }
+  </section>
+
+  @if (showProjects) {
+    <section class="demo">
+      <h2 class="section-title">2. Repeat Items with &#64;for</h2>
+
+      <ol>
+        @for (project of projects; track project.name; let i = $index) {
+          <li>
+            <strong>{{ project.name }}</strong>
+            — {{ project.tech }}
+
+            @if (i === 0) {
+              <span class="tag">Featured</span>
+            }
+          </li>
+        } @empty {
+          <li>No projects yet.</li>
+        }
+      </ol>
+
+      <p class="hint">
+        {{ projects.length }} projects listed.
+        The $index value starts at 0.
+      </p>
+    </section>
+  }
+
+  <section class="demo">
+    <h2 class="section-title">3. Choose a Case with &#64;switch</h2>
+
+    <label for="level">Show tools at level:</label>
+
+    <select id="level" [(ngModel)]="selectedLevel">
+      <option>All</option>
+      <option>Beginner</option>
+      <option>Intermediate</option>
+      <option>Advanced</option>
+    </select>
+
+    <ul class="levels">
+      @for (item of filteredProficiencies(); track item.tool) {
+        <li>
+          <strong>{{ item.tool }}</strong>:
+
+          @switch (item.level) {
+            @case ('Beginner') {
+              <span class="level beginner">
+                Beginner · still learning
+              </span>
+            }
+
+            @case ('Intermediate') {
+              <span class="level intermediate">
+                Intermediate · comfortable using it
+              </span>
+            }
+
+            @case ('Advanced') {
+              <span class="level advanced">
+                Advanced · can teach others
+              </span>
+            }
+          }
+        </li>
+      } @empty {
+        <li class="muted">
+          No tools at the {{ selectedLevel }} level.
+        </li>
+      }
+    </ul>
+  </section>
+</main>

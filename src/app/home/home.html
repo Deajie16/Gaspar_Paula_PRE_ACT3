@@ -1,0 +1,61 @@
+<main class="portfolio">
+  <app-header
+    [fullName]="fullName"
+    [location]="location"
+    [phone]="phone"
+    [email]="email"
+    [profile]="profile"
+  />
+
+  <div class="main-content">
+    <header class="welcome">
+      <div>
+        <p class="eyebrow">✿ A LITTLE INTRODUCTION ✿</p>
+
+        <h2>Welcome to my<br /><span>little world!</span></h2>
+
+        <p>
+          Learning, growing, and creating beautiful things
+          one line of code at a time. ♡
+        </p>
+      </div>
+
+      <div class="welcome-decoration">🌷</div>
+    </header>
+
+    <app-profile-card />
+
+    <app-skills
+      [skills]="skills"
+      (skillSelected)="onSkillSelected($event)"
+    />
+
+    <section class="quote-card">
+      <span class="quote-decoration">୨୧</span>
+
+      <h2>My Little Reminder</h2>
+
+      <p>
+        "Believe in yourself, embrace every little progress,
+        and never stop chasing your dreams."
+      </p>
+
+      <span class="quote-decoration">♡</span>
+    </section>
+
+    <section class="content-card interaction">
+      <div class="card-heading">
+        <span>03.</span>
+        <h2 class="section-title">My Skill Selection</h2>
+        <span class="heart">♡</span>
+      </div>
+
+      <p>{{ message }}</p>
+    </section>
+
+    <app-footer
+      [fullName]="fullName"
+      [proficiencies]="proficiencies"
+    />
+  </div>
+</main>

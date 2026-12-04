@@ -1,0 +1,110 @@
+.portfolio {
+  max-width: 1250px;
+  margin: 35px auto;
+  padding: 25px;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.main-content {
+  min-width: 0;
+}
+
+.welcome {
+  min-height: 240px;
+  padding: 35px;
+  background: #fff0f5;
+  border: 1px solid #f0c5d5;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.eyebrow {
+  color: #c66b91;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.welcome h2 {
+  color: #a84e75;
+  font-size: 32px;
+  line-height: 1.3;
+}
+
+.welcome h2 span {
+  color: #d68ba8;
+}
+
+.welcome p {
+  color: #92677a;
+}
+
+.welcome-decoration {
+  font-size: 65px;
+}
+
+.quote-card {
+  margin: 25px 0;
+  padding: 35px;
+  background: #fce8f0;
+  border: 1px solid #f0c5d5;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.quote-card h2 {
+  color: #a84e75;
+}
+
+.quote-card p {
+  color: #76505f;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.quote-decoration {
+  display: block;
+  color: #c66b91;
+  font-size: 25px;
+}
+
+.interaction {
+  padding: 25px;
+  background: #fff0f5;
+  border: 1px solid #f0c5d5;
+  border-radius: 18px;
+}
+
+.interaction p {
+  padding: 14px;
+  border-left: 4px solid #c66b91;
+  background: white;
+  color: #76505f;
+  border-radius: 5px;
+}
+
+@media (max-width: 700px) {
+  .portfolio {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding: 12px;
+  }
+
+  .welcome {
+    padding: 22px;
+  }
+
+  .welcome h2 {
+    font-size: 25px;
+  }
+
+  .welcome-decoration {
+    font-size: 45px;
+  }
+}
